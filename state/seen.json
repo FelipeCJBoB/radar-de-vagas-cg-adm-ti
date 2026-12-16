@@ -1,0 +1,1227 @@
+{
+ "last_run": "2026-12-15T21:25:47",
+ "jobs": {
+  "aeec02fb0af94932": {
+   "key": "programador de pcp jr - campina grande - pb|alpargatas",
+   "aliases": [
+    "programador de pcp jr - campina grande - pb|alpargatas s.a."
+   ],
+   "ext_keys": [
+    "ext:gupy:12916619"
+   ],
+   "title": "Programador de PCP Jr - Campina Grande - PB",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI5MTY2MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 100,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "95a160d456bb8629": {
+   "key": "assistente administrativo (gestao de sinistro) / campina grande-pb|jbclube",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Administrativo (Gestão de Sinistro) / Campina Grande-PB",
+   "company": "Jbclube",
+   "url": "https://br.indeed.com/viewjob?jk=0ef038c15a64340d",
+   "source": "indeed",
+   "score": 96,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "ea8d32a76ff32f9c": {
+   "key": "assistente administrativo (gestao de sinistro) | campina grande-pb|jb protecao patrimonial",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Administrativo (Gestão de Sinistro) | Campina Grande-PB",
+   "company": "JB Proteção Patrimonial",
+   "url": "https://br.indeed.com/viewjob?jk=2dd6fbd648da02c8",
+   "source": "indeed",
+   "score": 96,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "d14e098fc7485bdc": {
+   "key": "assistente administrativo (gestao de sinistro) / campina grande-pb|jb protecao veicular",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Administrativo (Gestão de Sinistro) / Campina Grande-PB",
+   "company": "JB Proteção Veicular",
+   "url": "https://br.linkedin.com/jobs/view/assistente-administrativo-gest%C3%A3o-de-sinistro-campina-grande-pb-at-jb-prote%C3%A7%C3%A3o-veicular-4472225504",
+   "source": "linkedin",
+   "score": 96,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "2f98f2a6dc679431": {
+   "key": "assistente administrativo interno campina grande pb|redepharma",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:13027573"
+   ],
+   "title": "ASSISTENTE ADMINISTRATIVO INTERNO CAMPINA GRANDE PB",
+   "company": "redepharma",
+   "url": "https://br.indeed.com/viewjob?jk=616cef0fd403ca11",
+   "source": "indeed",
+   "score": 95,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "1f8b1eba40ef9bcb": {
+   "key": "analista de pcp jr - campina grande - pb|alpargatas",
+   "aliases": [
+    "analista de pcp jr - campina grande - pb|alpargatas s.a."
+   ],
+   "ext_keys": [
+    "ext:gupy:12540139"
+   ],
+   "title": "Analista de PCP Jr - Campina Grande - PB",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI1NDAxMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 93,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "ebc7e6b1cdef9782": {
+   "key": "analista de compras jr. - hunicg|unimed",
+   "aliases": [
+    "analista de compras jr. - hunicg|unimed campina grande"
+   ],
+   "ext_keys": [
+    "ext:gupy:12746984"
+   ],
+   "title": "Analista de Compras Jr. - HUniCG",
+   "company": "Unimed",
+   "url": "https://br.indeed.com/viewjob?jk=a7a54f5fc06ced73",
+   "source": "indeed",
+   "score": 93,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "5f38ce2d0867e214": {
+   "key": "assistente administrativo|unifacisa centro universitario",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Administrativo",
+   "company": "Unifacisa Centro Universitário",
+   "url": "https://br.linkedin.com/jobs/view/assistente-administrativo-at-unifacisa-centro-universit%C3%A1rio-4493006383",
+   "source": "linkedin",
+   "score": 93,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "683c3e1b63937f76": {
+   "key": "assistente de rh ou faturamento - o sortidao|ag consultoria",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE DE RH OU FATURAMENTO - O SORTIDÃO",
+   "company": "AG Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=8da7ee356abf749f",
+   "source": "indeed",
+   "score": 93,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "7f26d0d121c62a98": {
+   "key": "assistente administrativo operacional|",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Administrativo Operacional",
+   "company": "",
+   "url": "https://br.indeed.com/viewjob?jk=516faee4f2d82da7",
+   "source": "indeed",
+   "score": 92,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "2152ccbc9aab8f97": {
+   "key": "assistente administrativo financeiro - distrito industrial (thalita amarante – gestao de pessoas e desenvolvimento humano)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE ADMINISTRATIVO FINANCEIRO - Distrito Industrial (Thalita Amarante – Gestão de Pessoas e Desenvolvimento Humano)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=86cf78e79ddbc120",
+   "source": "indeed",
+   "score": 92,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "e7674cdbae6fa654": {
+   "key": "analista fiscal junior [campina grande]|redecompras",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista Fiscal Júnior [Campina Grande]",
+   "company": "redecompras",
+   "url": "https://br.indeed.com/viewjob?jk=3c34530c266cdd81",
+   "source": "indeed",
+   "score": 90,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "74bae312ac63af48": {
+   "key": "assistente administrativo - planejamento de compras|hospital help",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Administrativo - Planejamento de Compras",
+   "company": "Hospital HELP",
+   "url": "https://br.linkedin.com/jobs/view/assistente-administrativo-planejamento-de-compras-at-hospital-help-4476456797",
+   "source": "linkedin",
+   "score": 90,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "ba05787be116245b": {
+   "key": "assistente financeiro - alto branco (grupo alerta)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE FINANCEIRO - Alto Branco (Grupo Alerta)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=4e58858b7e957c27",
+   "source": "indeed",
+   "score": 90,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "2f083725cab70e03": {
+   "key": "auxiliar administrativo - vaga exclusiva para pcd (banco de talentos)|grupo gotemburgo",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "AUXILIAR ADMINISTRATIVO - VAGA EXCLUSIVA PARA PCD (BANCO DE TALENTOS)",
+   "company": "Grupo Gotemburgo",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-administrativo-vaga-exclusiva-para-pcd-banco-de-talentos-at-gotemburgo-concession%C3%A1ria-volvo-caminh%C3%B5es-%C3%B4nibus-e-equipamentos-de-constru%C3%A7%C3%A3o-4490337638",
+   "source": "linkedin",
+   "score": 90,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "e19019a5231f7604": {
+   "key": "assistente administrativo - vaga exclusiva para pessoas com deficiencia (pcd)|gotemburgo veiculos ltda",
+   "aliases": [
+    "assistente administrativo - vaga exclusiva para pessoas com deficiencia (pcd)|grupo gotemburgo"
+   ],
+   "ext_keys": [],
+   "title": "ASSISTENTE ADMINISTRATIVO - VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA (PCD)",
+   "company": "Gotemburgo Veículos Ltda",
+   "url": "https://br.indeed.com/viewjob?jk=548d9850b83a567c",
+   "source": "indeed",
+   "score": 90,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "91127bbcfc54d343": {
+   "key": "assistente administrativo i (facilities) | campina grande-pb|vagas grupo digna",
+   "aliases": [
+    "assistente administrativo i (facilities) | campina grande-pb|grupo digna"
+   ],
+   "ext_keys": [
+    "ext:gupy:12979350"
+   ],
+   "title": "Assistente Administrativo I (Facilities) | Campina Grande-PB",
+   "company": "Vagas Grupo Digna",
+   "url": "https://br.indeed.com/viewjob?jk=9b14f892d640b195",
+   "source": "indeed",
+   "score": 90,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "b792534c623259d2": {
+   "key": "assistente financeiro|hospital help",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Financeiro",
+   "company": "Hospital HELP",
+   "url": "https://br.linkedin.com/jobs/view/assistente-financeiro-at-hospital-help-4495711553",
+   "source": "linkedin",
+   "score": 90,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "16117d3f371c2be5": {
+   "key": "assistente administrativo jr - new holland|grupo bamaq",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Administrativo Jr - New Holland",
+   "company": "Grupo Bamaq",
+   "url": "https://br.indeed.com/viewjob?jk=ea87c6a49a59d49c",
+   "source": "indeed",
+   "score": 90,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "b132020a66922c21": {
+   "key": "assistente administrativo/financeiro - doutor pizza|ag consultoria",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE ADMINISTRATIVO/FINANCEIRO - DOUTOR PIZZA",
+   "company": "AG Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=4d53c0bc1290ed73",
+   "source": "indeed",
+   "score": 90,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "bd6494d64ccd0406": {
+   "key": "assistente administrativo - apoio academico|hospital help",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Administrativo - Apoio Acadêmico",
+   "company": "Hospital HELP",
+   "url": "https://br.linkedin.com/jobs/view/assistente-administrativo-apoio-acad%C3%AAmico-at-hospital-help-4476686453",
+   "source": "linkedin",
+   "score": 87,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "74a7282f6f8808ec": {
+   "key": "assistente operacional|proxxima telecomunicacoes s.a.",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE OPERACIONAL",
+   "company": "PROXXIMA TELECOMUNICACOES S.A.",
+   "url": "https://br.indeed.com/viewjob?jk=8f5ecf3bd0545126",
+   "source": "indeed",
+   "score": 87,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "7c52a114ab7700bc": {
+   "key": "assistente operacional|proxxima telecom",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE OPERACIONAL",
+   "company": "Proxxima Telecom",
+   "url": "https://br.linkedin.com/jobs/view/assistente-operacional-at-proxxima-telecom-4487018349",
+   "source": "linkedin",
+   "score": 87,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "67faea0559179fbf": {
+   "key": "assistente administrativo - distrito industrial (tag paramentacao medica)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE ADMINISTRATIVO - Distrito Industrial (Tag Paramentação Médica)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=9c770ee3f78b904f",
+   "source": "indeed",
+   "score": 87,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "e5c5d3204a671927": {
+   "key": "assistente administrativo|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente Administrativo",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/assistente-administrativo-at-jobbol-4493985130",
+   "source": "linkedin",
+   "score": 87,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "da3f550e3e295934": {
+   "key": "assistente de sistema bi|proxxima telecomunicacoes s.a.",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente de Sistema BI",
+   "company": "PROXXIMA TELECOMUNICACOES S.A.",
+   "url": "https://br.indeed.com/viewjob?jk=5bab05c2d210a368",
+   "source": "indeed",
+   "score": 87,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "f85592d0c11de721": {
+   "key": "assistente de logistica|nilo maia distribuidora",
+   "aliases": [
+    "assistente de logistica|distribuidora maia"
+   ],
+   "ext_keys": [],
+   "title": "Assistente de Logística",
+   "company": "Nilo Maia Distribuidora",
+   "url": "https://br.indeed.com/viewjob?jk=1aa5b4cb9f620339",
+   "source": "indeed",
+   "score": 84,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "7cbc74e0da5cfa57": {
+   "key": "assistente de logistica|distac",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente de Logística",
+   "company": "DISTAC",
+   "url": "https://br.indeed.com/viewjob?jk=ef0c77366bc8ab19",
+   "source": "indeed",
+   "score": 84,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "2f782a81828ec96b": {
+   "key": "auxiliar de estoque - vaga exclusiva para pessoas com deficiencia (pcd)|grupo gotemburgo",
+   "aliases": [
+    "auxiliar de estoque - exclusiva para pcd|grupo gotemburgo"
+   ],
+   "ext_keys": [],
+   "title": "Auxiliar de Estoque - VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA (PCD)",
+   "company": "Grupo Gotemburgo",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-de-estoque-vaga-exclusiva-para-pessoas-com-defici%C3%AAncia-pcd-at-gotemburgo-concession%C3%A1ria-volvo-caminh%C3%B5es-%C3%B4nibus-e-equipamentos-de-constru%C3%A7%C3%A3o-4495899595",
+   "source": "linkedin",
+   "score": 84,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "4976d131dd43a22b": {
+   "key": "assistente logistica i|coopercargo coop. dos transp de joinville",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE LOGISTICA I",
+   "company": "COOPERCARGO COOP. DOS TRANSP DE JOINVILLE",
+   "url": "https://br.indeed.com/viewjob?jk=5b2069e94a05792a",
+   "source": "indeed",
+   "score": 84,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "8f5d3c5178cb6aa8": {
+   "key": "analista de controladoria pleno|centroodontologico",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Controladoria Pleno",
+   "company": "Centroodontologico",
+   "url": "https://br.indeed.com/viewjob?jk=644cd139dfecb939",
+   "source": "indeed",
+   "score": 82,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "2d6a9f3b7f342c1c": {
+   "key": "tecnico de suporte jr|proxxima telecomunicacoes s.a.",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "TECNICO DE SUPORTE JR",
+   "company": "PROXXIMA TELECOMUNICACOES S.A.",
+   "url": "https://br.indeed.com/viewjob?jk=1abb289f0acc3309",
+   "source": "indeed",
+   "score": 81,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "2560f36bb0977a66": {
+   "key": "tecnico de suporte jr|proxxima telecom",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "TECNICO DE SUPORTE JR",
+   "company": "Proxxima Telecom",
+   "url": "https://br.linkedin.com/jobs/view/tecnico-de-suporte-jr-at-proxxima-telecom-4492080072",
+   "source": "linkedin",
+   "score": 81,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "6fdd4f1bf7508574": {
+   "key": "assistente de compras - distrito industrial (plastman)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE DE COMPRAS - Distrito Industrial (Plastman)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=84645f15484f2f27",
+   "source": "indeed",
+   "score": 81,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "08b1eb4f13cc67d3": {
+   "key": "assistente de compras|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente de Compras",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/assistente-de-compras-at-jobbol-4494699969",
+   "source": "linkedin",
+   "score": 81,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "0b2ff7f9e2c60fc7": {
+   "key": "assistente de sistema bi|proxxima telecom",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente de Sistema BI",
+   "company": "Proxxima Telecom",
+   "url": "https://br.linkedin.com/jobs/view/assistente-de-sistema-bi-at-proxxima-telecom-4496037561",
+   "source": "linkedin",
+   "score": 81,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "248df044fde51b14": {
+   "key": "assistente de expedicao|map servicos graficos e comunicacao eireli",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente de Expedição",
+   "company": "Map Serviços Gráficos e comunicação Eireli",
+   "url": "https://br.indeed.com/viewjob?jk=d8d7f07892281254",
+   "source": "indeed",
+   "score": 81,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "80591c05397429ba": {
+   "key": "assistente de controle de estoque|distac",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE DE CONTROLE DE ESTOQUE",
+   "company": "DISTAC",
+   "url": "https://br.indeed.com/viewjob?jk=382bb06033596c92",
+   "source": "indeed",
+   "score": 81,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "cffd1ca90b5317a1": {
+   "key": "assistente de recursos humanos|novo mateus",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Assistente de Recursos Humanos",
+   "company": "Novo Mateus",
+   "url": "https://br.indeed.com/viewjob?jk=fa50b714511707c9",
+   "source": "indeed",
+   "score": 78,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "c670295929b7ef15": {
+   "key": "assistente de rh/dp (mrh gestao - tambau)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ASSISTENTE DE RH/DP (Mrh Gestão - Tambaú)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=e9c8a096a61acf30",
+   "source": "indeed",
+   "score": 78,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "945ce211452a8991": {
+   "key": "auxiliar financeiro campina grande pb|redepharma",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:13010060"
+   ],
+   "title": "AUXILIAR FINANCEIRO CAMPINA GRANDE PB",
+   "company": "redepharma",
+   "url": "https://br.indeed.com/viewjob?jk=a81bb93aac7de1d9",
+   "source": "indeed",
+   "score": 78,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "989847a8aaf4174e": {
+   "key": "analista inteligencia artificial pl|stefanini group",
+   "aliases": [
+    "analista inteligencia artificial pl|stefanini brasil"
+   ],
+   "ext_keys": [
+    "ext:gupy:13021866"
+   ],
+   "title": "ANALISTA INTELIGENCIA ARTIFICIAL PL",
+   "company": "Stefanini Group",
+   "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwMjE4NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 72,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "30325c56c84e7fae": {
+   "key": "faturista (tguinho)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "FATURISTA (Tguinho)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=771360c49035e58e",
+   "source": "indeed",
+   "score": 72,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "d0402f3946e120e6": {
+   "key": "analista de automacao de testes (qa)|accenture",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Automação de Testes (QA)",
+   "company": "Accenture",
+   "url": "https://br.indeed.com/viewjob?jk=2c5b08cc957c7c7e",
+   "source": "indeed",
+   "score": 71,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "79a5e6c955ffc370": {
+   "key": "analista de compras - toda obra|ag consultoria",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE COMPRAS - TODA OBRA",
+   "company": "AG Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=d023d48f4e949e51",
+   "source": "indeed",
+   "score": 70,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "e2469408800f0d7a": {
+   "key": "auxiliar de escritorio - hotel mais 1|ag consultoria",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "AUXILIAR DE ESCRITÓRIO - HOTEL MAIS 1",
+   "company": "AG Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=94aa832696a47761",
+   "source": "indeed",
+   "score": 70,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "3e13bd6e69258acd": {
+   "key": "auxiliar administrativo|unifacisa centro universitario",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Auxiliar Administrativo",
+   "company": "Unifacisa Centro Universitário",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-administrativo-at-unifacisa-centro-universit%C3%A1rio-4491350700",
+   "source": "linkedin",
+   "score": 70,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "75ea5a2015cb5bb8": {
+   "key": "analista de logistica|distac",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Logística",
+   "company": "DISTAC",
+   "url": "https://br.indeed.com/viewjob?jk=560e311a3299b17c",
+   "source": "indeed",
+   "score": 70,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "00833b2517a1f823": {
+   "key": "analista de qualidade e processos|centroodontologico",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Qualidade e Processos",
+   "company": "Centroodontologico",
+   "url": "https://br.indeed.com/viewjob?jk=39f5db2fcb5a7dfe",
+   "source": "indeed",
+   "score": 70,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "55fe5e311b0bd89d": {
+   "key": "analista de credito e cadastro (aco brazil)|jobbol",
+   "aliases": [
+    "analista de credito e cadastro|jobbol"
+   ],
+   "ext_keys": [],
+   "title": "ANALISTA DE CRÉDITO E CADASTRO (Aço Brazil)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=739dd89277a2e54e",
+   "source": "indeed",
+   "score": 70,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "3c6e867239dc0c47": {
+   "key": "assistente de administracao pessoal|administrador de redes",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:13008587"
+   ],
+   "title": "Assistente de Administração Pessoal",
+   "company": "ADMINISTRADOR DE REDES",
+   "url": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTMwMDg1ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 68,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "d465c92d969c88c5": {
+   "key": "faturista|redepharma",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Faturista",
+   "company": "Redepharma",
+   "url": "https://br.linkedin.com/jobs/view/faturista-at-redepharma-4491078880",
+   "source": "linkedin",
+   "score": 67,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "a8a41773b40bb680": {
+   "key": "comprador(a) de obras e suprimentos|matriz consultoria",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Comprador(a) de Obras e Suprimentos",
+   "company": "Matriz Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=65527645603f77c5",
+   "source": "indeed",
+   "score": 67,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "35bae886f55ab027": {
+   "key": "auxiliar administrativo (aco brazil)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "AUXILIAR ADMINISTRATIVO (Aço Brazil)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=820f53f12b159fba",
+   "source": "indeed",
+   "score": 67,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "9f66ad01d832375c": {
+   "key": "faturista (aco brazil)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "FATURISTA (Aço Brazil)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=4935643c70e4e038",
+   "source": "indeed",
+   "score": 67,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "acc053c8dcff673c": {
+   "key": "auxiliar administrativo|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Auxiliar Administrativo",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-administrativo-at-jobbol-4499223080",
+   "source": "linkedin",
+   "score": 67,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "bd0698def8c40b2d": {
+   "key": "faturista|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Faturista",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/faturista-at-jobbol-4499214695",
+   "source": "linkedin",
+   "score": 67,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "4ffdc37baebf6ae1": {
+   "key": "auxiliar de expedicao - bodocongo (industria de papel da paraiba)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "AUXILIAR DE EXPEDIÇÃO - Bodocongó (Indústria de Papel da Paraíba)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=3d4224f8296c13b9",
+   "source": "indeed",
+   "score": 66,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "9a970fd0a894706e": {
+   "key": "conferente (loja 22 - campina grande/pb)|freitas varejo",
+   "aliases": [
+    "conferente (loja 22 - campina grande/pb)|freitas"
+   ],
+   "ext_keys": [
+    "ext:gupy:12998876"
+   ],
+   "title": "Conferente (Loja 22 - Campina Grande/PB)",
+   "company": "FREITAS VAREJO",
+   "url": "https://br.indeed.com/viewjob?jk=3b81cb1455761f41",
+   "source": "indeed",
+   "score": 66,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "861e09ec16935bf4": {
+   "key": "analista fiscal - atacadao home center|ag consultoria",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA FISCAL - ATACADÃO HOME CENTER",
+   "company": "AG Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=9aa4aaf36ce3e55c",
+   "source": "indeed",
+   "score": 66,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "aed3f21ad3548c4f": {
+   "key": "conferente (atacadao farias)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "CONFERENTE (Atacadão Farias)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=5978122bb49329f9",
+   "source": "indeed",
+   "score": 66,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "549ab50f8d36fd33": {
+   "key": "auxiliar de expedicao|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Auxiliar de Expedição",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-de-expedi%C3%A7%C3%A3o-at-jobbol-4500426190",
+   "source": "linkedin",
+   "score": 66,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "e81cb008ce8a97f0": {
+   "key": "conferente (tguinho)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "CONFERENTE (Tguinho)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=b126d588c303966f",
+   "source": "indeed",
+   "score": 66,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "7fbbccbdcbde6c37": {
+   "key": "estoquista/conferente - embalagens de papelao|matriz consultoria",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estoquista/Conferente - Embalagens de Papelão",
+   "company": "Matriz Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=311f41a785f7d1c8",
+   "source": "indeed",
+   "score": 66,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "29a2a6ce2a610df9": {
+   "key": "estoquista - o boticario | campina grande/pb|gncf",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estoquista - O Boticário | Campina Grande/PB",
+   "company": "GNCF",
+   "url": "https://br.indeed.com/viewjob?jk=5fc9ca62f73ee4c6",
+   "source": "indeed",
+   "score": 64,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "086bebeda980bd31": {
+   "key": "analista de rh generalista - almeida & amorim|ag consultoria",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE RH GENERALISTA - ALMEIDA & AMORIM",
+   "company": "AG Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=5a2c0fed009414ae",
+   "source": "indeed",
+   "score": 64,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "3a8519d5c794579a": {
+   "key": "almoxarife - campina grande-pb|vivo (telefonica brasil)",
+   "aliases": [
+    "almoxarife - campina grande-pb|vem pra vivo!"
+   ],
+   "ext_keys": [
+    "ext:gupy:12923221"
+   ],
+   "title": "Almoxarife - Campina Grande-PB",
+   "company": "Vivo (Telefônica Brasil)",
+   "url": "https://br.indeed.com/viewjob?jk=66398f8e9aee7d51",
+   "source": "indeed",
+   "score": 64,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "d37a7d35f94fd3ae": {
+   "key": "planejador|verzani & sandrini",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Planejador",
+   "company": "Verzani & Sandrini",
+   "url": "https://br.indeed.com/viewjob?jk=a8ebcc0987c7d9e0",
+   "source": "indeed",
+   "score": 64,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "9486941ae0ecd8af": {
+   "key": "ambev i conferente de armazem - (campina grande/ pb)|ambev",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12970842"
+   ],
+   "title": "AMBEV I Conferente de Armazém - (Campina Grande/ PB)",
+   "company": "Ambev",
+   "url": "https://ambev.gupy.io/job/eyJqb2JJZCI6MTI5NzA4NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 64,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "ebada76b7b87baad": {
+   "key": "engenheiro de suporte nivel 2 – salesforce conga clm|accenture",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Engenheiro de Suporte Nível 2 – Salesforce Conga CLM",
+   "company": "Accenture",
+   "url": "https://br.indeed.com/viewjob?jk=15f129a4dd92513e",
+   "source": "indeed",
+   "score": 63,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "a5ad097cf4c3c9d8": {
+   "key": "auxiliar de operacoes logisticas - campina grande/pb|kuehne+nagel brasil",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12511849"
+   ],
+   "title": "Auxiliar de Operações Logísticas - Campina Grande/PB",
+   "company": "Kuehne+Nagel Brasil",
+   "url": "https://br.indeed.com/viewjob?jk=565df3f3c85a547c",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "560e17d93c5ed0ef": {
+   "key": "analista de recursos humanos|nsm manutencao (npe)",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE RECURSOS HUMANOS",
+   "company": "NSM MANUTENCAO (NPE)",
+   "url": "https://br.indeed.com/viewjob?jk=81794a897ca440ab",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "e26bb11679aa898e": {
+   "key": "auxiliar de logistica|nazaria distribuidora",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12916546"
+   ],
+   "title": "Auxiliar de Logística",
+   "company": "NAZARIA DISTRIBUIDORA",
+   "url": "https://br.indeed.com/viewjob?jk=959be89ec860a93b",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "9b4a15ee5bf565e1": {
+   "key": "analista de departamento pessoal|uninassau",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Departamento Pessoal",
+   "company": "UNINASSAU",
+   "url": "https://br.indeed.com/viewjob?jk=32bdeacb727e300b",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "3b90941ebb7a325d": {
+   "key": "estoquista|muniz auto center",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estoquista",
+   "company": "Muniz Auto Center",
+   "url": "https://br.indeed.com/viewjob?jk=5d265a4455353f5a",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "3bf9875bc3e5fb19": {
+   "key": "auxiliar de logistica|distac",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Auxiliar de Logística",
+   "company": "DISTAC",
+   "url": "https://br.indeed.com/viewjob?jk=51bba8dfd5ddb0b7",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "ef616a2922974de1": {
+   "key": "conferente|distac",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Conferente",
+   "company": "DISTAC",
+   "url": "https://br.indeed.com/viewjob?jk=6a6aae6bc554307a",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "c7007913ed5944e7": {
+   "key": "auxiliar de estoque - distrito industrial (tag paramentacao medica)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "AUXILIAR DE ESTOQUE - Distrito Industrial (Tag Paramentação Médica)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=eeade8e4cd8892b5",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "c7eff704a0a685a7": {
+   "key": "auxiliar de estoque|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Auxiliar de Estoque",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-de-estoque-at-jobbol-4493980282",
+   "source": "linkedin",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "d5f3da6f3260c1b8": {
+   "key": "auxiliar de ti|giuseppestuckert",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Auxiliar de TI",
+   "company": "Giuseppestuckert",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-de-ti-at-giuseppestuckert-4493041053",
+   "source": "linkedin",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "42312c95eb7badd7": {
+   "key": "estoquista|atacado do lojista",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Estoquista",
+   "company": "Atacado do Lojista",
+   "url": "https://br.indeed.com/viewjob?jk=5fc8b769364aec02",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "12b7fea2b698d1b5": {
+   "key": "auxiliar de logistica - banco de talentos|gruposc distribuidora de medicamentos",
+   "aliases": [],
+   "ext_keys": [
+    "ext:gupy:12950963"
+   ],
+   "title": "Auxiliar de Logística - Banco de Talentos",
+   "company": "GrupoSC Distribuidora de Medicamentos",
+   "url": "https://gruposc.gupy.io/job/eyJqb2JJZCI6MTI5NTA5NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "ae436746bf05b421": {
+   "key": "campina grande/pe - auxiliar de logistica - shopee|gnx group",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "CAMPINA GRANDE/PE - AUXILIAR DE LOGÍSTICA - SHOPEE",
+   "company": "GNX Group",
+   "url": "https://br.indeed.com/viewjob?jk=cb4d20bd3de65aa1",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "42c49ad2e69dbe9e": {
+   "key": "estoquista - distribuidora esperanca|ag consultoria",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ESTOQUISTA - DISTRIBUIDORA ESPERANÇA",
+   "company": "AG Consultoria",
+   "url": "https://br.indeed.com/viewjob?jk=219bc651755ce2f3",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "f13e208fcf29ffe7": {
+   "key": "auditor de estoque (aco brazil)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "AUDITOR DE ESTOQUE (Aço Brazil)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=99e88873c62325fd",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "4640e4480077dd7c": {
+   "key": "conferente (aco brazil)|jobbol",
+   "aliases": [
+    "conferente de estoque (aco brazil)|jobbol"
+   ],
+   "ext_keys": [],
+   "title": "CONFERENTE (Aço Brazil)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=4b65e027d937b788",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "45594b6edaf3d09c": {
+   "key": "conferente - centro (d'bolonha)|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "CONFERENTE - Centro (D'bolonha)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=51efb2d510c5b939",
+   "source": "indeed",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "732284e1c3460298": {
+   "key": "conferente de estoque|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Conferente de Estoque",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/conferente-de-estoque-at-jobbol-4499203958",
+   "source": "linkedin",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "84a3b97bdf222065": {
+   "key": "conferente|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Conferente",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/conferente-at-jobbol-4499280435",
+   "source": "linkedin",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "ed97e5258f24d722": {
+   "key": "auditor de estoque|jobbol",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Auditor de Estoque",
+   "company": "Jobbol",
+   "url": "https://br.linkedin.com/jobs/view/auditor-de-estoque-at-jobbol-4499208835",
+   "source": "linkedin",
+   "score": 61,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "653e746b2c8e2487": {
+   "key": "analista academico ead pleno|uninassau",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista Acadêmico EAD pleno",
+   "company": "UNINASSAU",
+   "url": "https://br.indeed.com/viewjob?jk=7b79bb3cd76570a7",
+   "source": "indeed",
+   "score": 59,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "4dd09946121019b1": {
+   "key": "auxiliar de departamento pessoal - centro (conttinova)|jobbol",
+   "aliases": [
+    "auxiliar de departamento pessoal|jobbol"
+   ],
+   "ext_keys": [],
+   "title": "AUXILIAR DE DEPARTAMENTO PESSOAL - Centro (Conttinova)",
+   "company": "Jobbol",
+   "url": "https://br.indeed.com/viewjob?jk=4d9d27e741a86904",
+   "source": "indeed",
+   "score": 58,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "0a7378d821c6f45c": {
+   "key": "analista de administracao de pessoal pl|proxxima telecomunicacoes s.a.",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE ADMINISTRACAO DE PESSOAL PL",
+   "company": "PROXXIMA TELECOMUNICACOES S.A.",
+   "url": "https://br.indeed.com/viewjob?jk=7ecf967491a431fe",
+   "source": "indeed",
+   "score": 56,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "faf3e1a11f4cfa3d": {
+   "key": "analista de comunicacao interna e d&i pleno | campina grande/pb|alpargatas",
+   "aliases": [
+    "analista de comunicacao interna e d&i pleno | campina grande/pb|alpargatas s.a."
+   ],
+   "ext_keys": [
+    "ext:gupy:12817807"
+   ],
+   "title": "Analista de Comunicação Interna e D&I Pleno | Campina Grande/PB",
+   "company": "Alpargatas",
+   "url": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI4MTc4MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "source": "gupy",
+   "score": 56,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "159af8d445e22988": {
+   "key": "analista de administracao de pessoal pl|proxxima telecom",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE ADMINISTRACAO DE PESSOAL PL",
+   "company": "Proxxima Telecom",
+   "url": "https://br.linkedin.com/jobs/view/analista-de-administracao-de-pessoal-pl-at-proxxima-telecom-4492968713",
+   "source": "linkedin",
+   "score": 53,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "750c927f01ac8edc": {
+   "key": "analista de trade marketing|proxxima telecomunicacoes s.a.",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "ANALISTA DE TRADE MARKETING",
+   "company": "PROXXIMA TELECOMUNICACOES S.A.",
+   "url": "https://br.indeed.com/viewjob?jk=35ece9c103aa4aae",
+   "source": "indeed",
+   "score": 53,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "9c1d08a102d9451f": {
+   "key": "analista de marketing|dppon",
+   "aliases": [],
+   "ext_keys": [],
+   "title": "Analista de Marketing",
+   "company": "Dppon",
+   "url": "https://br.indeed.com/viewjob?jk=9e478140f31ff71f",
+   "source": "indeed",
+   "score": 50,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  }
+ }
+}

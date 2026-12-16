@@ -1,0 +1,730 @@
+# Radar de Vagas Laplace - Campina Grande e entorno: administrativo, analista, sistemas e software
+perfil: perfil.md
+intervalo_dias: 5
+lookback_days: 20
+first_run_lookback_days: 90
+estado:
+  key_ttl_days: 30
+  keep_days: 120
+regiao:
+  estados:
+  - PB
+  base:
+    cidade: Campina Grande
+    uf: PB
+  alcance: lista
+  cidades:
+  - Campina Grande
+  - Queimadas
+  - Lagoa Seca
+  - Puxinanã
+  - Massaranduba
+  apelidos: {}
+  remoto: nao
+  fuso: America/Fortaleza
+  idioma_ia: pt-BR
+  aceitar_sem_cidade: true
+alvo:
+  nivel: junior
+  aceita_niveis:
+  - pleno
+termos_busca:
+- administrativo
+- assistente administrativo
+- auxiliar administrativo
+- analista
+- analista administrativo
+- financeiro
+- contas a pagar
+- faturamento
+- crédito
+- cobrança
+- cadastro
+- tesouraria
+- fiscal
+- contábil
+- departamento pessoal
+- recursos humanos
+- logística
+- estoque
+- compras
+- pcp
+- planejamento
+- controladoria
+- processos
+- qualidade
+- escritório
+- sistemas
+- software
+- desenvolvedor
+- programador
+- qa testes
+- dados
+- suporte ti
+- tecnologia da informação
+- infraestrutura
+- implantação
+- automação de testes
+- sap
+categorias:
+  administrativo_financeiro:
+    nome: Administrativo e Financeiro
+    prioridade: 1
+    bonus: 12
+    titulo:
+    - assistente administrativo
+    - auxiliar administrativo
+    - analista administrativo
+    - assistente financeiro
+    - auxiliar financeiro
+    - analista financeiro
+    - contas a pagar
+    - contas a receber
+    - tesouraria
+    - analista de cobrança
+    - auxiliar de cobrança
+    - assistente de faturamento
+    - analista de faturamento
+    - auxiliar de escritório
+    - back office
+    - backoffice
+    - secretária executiva
+    - assistente de diretoria
+    - assistente administrativa
+    - auxiliar administrativa
+    - auxiliar adm
+    - assistente adm
+    - analista adm
+    - agente administrativo
+    - administrativo
+    - administrativa
+    - financeiro
+    - financeira
+    - credito e cadastro
+    - analista de credito
+    - assistente de credito
+    - auxiliar de credito
+    - analista de cadastro
+    - assistente de cadastro
+    - auxiliar de cadastro
+    - cobranca
+    - faturista
+    - faturamento
+    - controladoria
+    - assistente de controladoria
+    - analista de contratos
+    - assistente de contratos
+    - auxiliar de contratos
+    - analista de planejamento
+    - assistente de planejamento
+    - auxiliar de planejamento
+    - digitador
+    - digitadora
+    - arquivista
+    - auxiliar de arquivo
+    - secretaria executiva
+    - analista de custos
+    - assistente de operacoes
+    - analista de operacoes
+    - analista de backoffice
+    - assistente de processos
+    - assistente de qualidade
+    - analista de qualidade
+    - assistente comercial interno
+    - assistente operacional
+    descricao:
+    - contas a pagar
+    - contas a receber
+    - fluxo de caixa
+    - conciliação bancária
+    - emissão de notas fiscais
+    - faturamento
+    - cobrança
+    - rotinas administrativas
+    - controle de documentos
+    - atendimento a fornecedores
+    excluir_titulo:
+    - vendas
+    - vendedor
+  ti_desenvolvimento:
+    nome: Desenvolvimento de Software
+    prioridade: 2
+    bonus: 10
+    titulo:
+    - full stack
+    - fullstack
+    - full-stack
+    - desenvolvedor web
+    - desenvolvedora web
+    - web developer
+    - backend
+    - back-end
+    - back end
+    - frontend
+    - front-end
+    - front end
+    - python
+    - node
+    - react
+    - django
+    - fastapi
+    - flask
+    - desenvolvedor de software
+    - software developer
+    - software engineer
+    - engenheiro de software
+    - desenvolvedor
+    - desenvolvedora
+    - programador
+    - programadora
+    - developer
+    - qa
+    - quality assurance
+    - automacao de testes
+    - analista de testes
+    - engenheiro de testes
+    - tester
+    - testador
+    - mobile
+    - flutter
+    - android
+    - ios
+    - java
+    - php
+    - c#
+    - golang
+    - dotnet
+    - .net
+    - analista desenvolvedor
+    - analista programador
+    - ux
+    - ui
+    - scrum master
+    - product owner
+    descricao:
+    - full stack
+    - fullstack
+    - react
+    - node
+    - django
+    - fastapi
+    - flask
+    - javascript
+    - typescript
+    - api rest
+    - rest api
+    - html
+    - css
+    - next.js
+    - vue
+    - angular
+    excluir_titulo:
+    - rater
+  ti_sistemas_erp:
+    nome: Sistemas e ERP
+    prioridade: 3
+    bonus: 8
+    titulo:
+    - sap
+    - abap
+    - erp
+    - totvs
+    - protheus
+    - datasul
+    - sankhya
+    - analista de sistemas
+    - analista de ti
+    - analista de tecnologia
+    - implantador
+    - implantadora
+    - implantação de sistemas
+    - consultor de sistemas
+    - consultora de sistemas
+    - analista funcional
+    - analista de negócios
+    - business analyst
+    - analista de processos
+    - analista de integração
+    - sistemas
+    - analista de suporte a sistemas
+    - analista de implantacao
+    - assistente de implantacao
+    - analista de produto
+    - analista de requisitos
+    - tecnologia da informacao
+    - salesforce
+    - engenheiro de suporte
+    descricao:
+    - sap
+    - sap ecc
+    - sap ewm
+    - s/4hana
+    - abap
+    - erp
+    - totvs
+    - protheus
+    - datasul
+    - implantação de sistemas
+    - parametrização
+    - analista funcional
+    - levantamento de requisitos
+    - mapeamento de processos
+    - crm
+    - salesforce
+  ti_dados_ia:
+    nome: Dados e IA
+    prioridade: 4
+    bonus: 6
+    titulo:
+    - dados
+    - data
+    - bi
+    - business intelligence
+    - power bi
+    - analytics
+    - etl
+    - dba
+    - banco de dados
+    - big data
+    - data lake
+    - dataops
+    - dbt
+    - data analyst
+    - data engineer
+    - data scientist
+    - inteligência artificial
+    - ia
+    - ai
+    - machine learning
+    - ml
+    - llm
+    - llms
+    - ia generativa
+    - generative ai
+    - genai
+    - nlp
+    - deep learning
+    - visão computacional
+    - computer vision
+    - ml engineer
+    - mlops
+    - cientista de ml
+    - agente de ia
+    - agentes de ia
+    - agente ia
+    - agentes ia
+    - agente de inteligência artificial
+    - agentes inteligentes
+    - agentes autônomos
+    - agentes llm
+    - ai agent
+    - ai agents
+    - agent ai
+    - agentic
+    - langchain
+    - langgraph
+    - crewai
+    - autogen
+    - mcp
+    - rag
+    - ai engineer
+    - engenheiro de ia
+    - engenheira de ia
+    - automação com ia
+    descricao:
+    - análise de dados
+    - engenharia de dados
+    - ciência de dados
+    - power bi
+    - sql
+    - etl
+    - pipeline de dados
+    - data warehouse
+    - dashboards
+    - looker
+    - tableau
+    - bigquery
+    - databricks
+    - spark
+    - airflow
+    - modelagem de dados
+    - banco de dados
+    - machine learning
+    - llm
+    - inteligência artificial
+    - modelos de linguagem
+    - openai
+    - anthropic
+    - claude
+    - gpt
+    - gemini
+    - hugging face
+    - pytorch
+    - tensorflow
+    - scikit-learn
+    - sklearn
+    - ia generativa
+    - generative ai
+    - nlp
+    - deep learning
+    - mlops
+    - prompt engineering
+    - langchain
+    - langgraph
+    - crewai
+    - autogen
+    - agentes de ia
+    - ai agents
+    - agentic
+    - multi-agent
+    - multiagente
+    - rag
+    - mcp
+    - function calling
+    - tool calling
+    - orquestração de agentes
+    - agentes autônomos
+    excluir_titulo:
+    - agente de negócios
+    - agente comercial
+    - data center
+  ti_infra_devops_seguranca:
+    nome: Infraestrutura, DevOps e Segurança da Informação
+    prioridade: 5
+    bonus: 6
+    titulo:
+    - devops
+    - sre
+    - site reliability
+    - engenheiro de infraestrutura
+    - analista de infraestrutura
+    - cloud engineer
+    - engenheiro de nuvem
+    - rpa
+    - automação de processos
+    - analista de automação
+    - engenheiro de automação
+    - platform engineer
+    - segurança da informação
+    - cibersegurança
+    - cyber security
+    - cybersecurity
+    - segurança cibernética
+    - security engineer
+    - security analyst
+    - soc
+    - pentest
+    - suporte tecnico
+    - suporte ti
+    - suporte de ti
+    - analista de suporte
+    - assistente de ti
+    - auxiliar de ti
+    - auxiliar de informatica
+    - tecnico de informatica
+    - tecnico em informatica
+    - help desk
+    - helpdesk
+    - service desk
+    - analista de redes
+    - tecnico de ti
+    - tecnico em ti
+    - administrador de redes
+    - infraestrutura de ti
+    - noc
+    - tecnico de suporte
+    descricao:
+    - devops
+    - kubernetes
+    - docker
+    - terraform
+    - ansible
+    - ci/cd
+    - jenkins
+    - github actions
+    - gitlab ci
+    - rpa
+    - uipath
+    - power automate
+    - n8n
+    - infraestrutura como código
+    - observabilidade
+    - segurança da informação
+    excluir_titulo:
+    - segurança do trabalho
+    - técnico de segurança
+    - engenheiro de segurança do trabalho
+    - analista de segurança do trabalho
+    - infraestrutura predial
+  logistica_suprimentos:
+    nome: Logística e Suprimentos
+    prioridade: 6
+    bonus: 6
+    titulo:
+    - analista de logística
+    - assistente de logística
+    - auxiliar de logística
+    - analista de compras
+    - assistente de compras
+    - comprador
+    - analista de suprimentos
+    - analista de materiais
+    - almoxarife
+    - auxiliar de almoxarifado
+    - conferente
+    - analista de estoque
+    - analista de pcp
+    - supply chain
+    - planejamento de demanda
+    - auxiliar de expedição
+    - logistica
+    - assistente de estoque
+    - auxiliar de estoque
+    - controle de estoque
+    - estoquista
+    - almoxarifado
+    - assistente de almoxarifado
+    - auxiliar de compras
+    - suprimentos
+    - pcp
+    - expedicao
+    - analista de transporte
+    - assistente de transporte
+    - auxiliar de transporte
+    - analista de frota
+    - assistente de frota
+    - auditor de estoque
+    - planejador
+    - operacoes logisticas
+    descricao:
+    - estoque
+    - almoxarifado
+    - recebimento de mercadorias
+    - expedição
+    - inventário
+    - cotação de fornecedores
+    - pedidos de compra
+    - wms
+    - controle de materiais
+    - roteirização
+  contabil_fiscal:
+    nome: Contábil e Fiscal
+    prioridade: 7
+    bonus: 3
+    titulo:
+    - contador
+    - contadora
+    - assistente contábil
+    - analista contábil
+    - auxiliar contábil
+    - analista fiscal
+    - assistente fiscal
+    - auxiliar fiscal
+    - analista tributário
+    - controller
+    - escrituração fiscal
+    - analista de contabilidade
+    - assistente de contabilidade
+    - auxiliar de contabilidade
+    - técnico em contabilidade
+    - técnico contábil
+    - contabil
+    - contabilidade
+    - assistente tributario
+    - auxiliar tributario
+    - escrita fiscal
+    - analista de auditoria
+    - assistente de auditoria
+    descricao:
+    - balanço
+    - balancete
+    - escrituração
+    - tributos
+    - obrigações acessórias
+    - sped
+    - icms
+    - pis
+    - cofins
+    - apuração de impostos
+    - conciliação contábil
+    excluir_titulo:
+    - fiscal de loja
+    - fiscal de prevenção
+    - fiscal de caixa
+    - fiscal de pátio
+    - fiscal de obra
+    - fiscal de obras
+  recursos_humanos:
+    nome: Recursos Humanos
+    prioridade: 8
+    bonus: 3
+    titulo:
+    - analista de rh
+    - assistente de rh
+    - auxiliar de rh
+    - recursos humanos
+    - recrutador
+    - recrutadora
+    - recrutamento e seleção
+    - analista de recrutamento
+    - departamento pessoal
+    - business partner de rh
+    - hrbp
+    - analista de treinamento
+    - analista de remuneração
+    - analista de benefícios
+    - talent acquisition
+    - rh
+    - dp
+    - assistente de dp
+    - auxiliar de dp
+    - analista de dp
+    - analista de gente
+    - assistente de gente
+    - gente e gestao
+    - folha de pagamento
+    - analista de pessoal
+    descricao:
+    - recrutamento e seleção
+    - folha de pagamento
+    - admissão
+    - demissão
+    - treinamento e desenvolvimento
+    - esocial
+    - benefícios
+    - clima organizacional
+    - cargos e salários
+    excluir_titulo:
+    - vendedor
+    - atendente
+    - vendas
+  outros_analistas:
+    nome: Outros cargos de analista
+    prioridade: 9
+    bonus: -5
+    titulo:
+    - analista
+    - analyst
+    excluir_titulo:
+    - analista clinico
+    - analista de laboratorio
+    - laboratorio
+senioridade:
+  junior:
+  - júnior
+  - junior
+  - jr
+  - jr.
+  - estágio
+  - estagiário
+  - estagiária
+  - trainee
+  - entry level
+  - iniciante
+  - aprendiz
+  - nível i
+  - assistente
+  pleno:
+  - pleno
+  - plena
+  - pl
+  - pl.
+  - mid-level
+  - mid level
+  - nível ii
+  senior:
+  - sênior
+  - senior
+  - sr
+  - sr.
+  - especialista
+  - specialist
+  - lead
+  - líder
+  - gerente
+  - manager
+  - coordenador
+  - coordenadora
+  - head
+  - principal
+  - staff
+  - diretor
+  - diretora
+  - arquiteto
+  - arquiteta
+  - tech lead
+  - supervisor
+  - supervisora
+  - nível iii
+excluir_titulo:
+- senior
+- sênior
+- sr
+- especialista
+- gerente
+- gerência
+- manager
+- coordenador
+- coordenadora
+- supervisor
+- supervisora
+- diretor
+- diretora
+- head
+- líder
+- lider
+- tech lead
+- staff
+- estágio
+- estagio
+- estagiário
+- estagiario
+- estagiária
+- estagiaria
+- aprendiz
+- internship
+- intern
+habilidades:
+- excel
+- pacote office
+- erp
+- sql
+- power bi
+fontes:
+  linkedin:
+    ativo: true
+    cidades_ancora: []
+    paginas: 2
+    buscar_descricao: true
+    max_descricoes: 80
+  indeed:
+    ativo: true
+    resultados_por_busca: 100
+    locais_extra:
+    - Campina Grande, PB
+  gupy:
+    ativo: true
+relatorio:
+  pasta: reports
+  html: docs/index.html
+  top_n: 20
+  url_publica: 'https://felipecjbob.github.io/radar-de-vagas-cg-adm-ti/'
+notificacoes:
+  telegram:
+    ativo: auto
+    top_n: 15
+  email:
+    ativo: auto
+avaliacao:
+  provedor: auto
+  max_vagas: 25
+  gemini:
+    modelo: gemini-flash-latest
+    modelos_reserva:
+    - gemini-flash-lite-latest
+    rpm: 10
+  anthropic:
+    modelo: claude-opus-5
+    esforco: low
+modelo:
+  repositorio: ''
